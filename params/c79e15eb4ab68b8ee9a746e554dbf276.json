@@ -1,0 +1,15 @@
+{
+  "maxInputPods": 2,
+  "maxInputPodsPublicStatements": 8,
+  "maxStatements": 48,
+  "maxPublicStatements": 8,
+  "maxCustomPredicates": 8,
+  "maxCustomPredicateVerifications": 8,
+  "maxCustomPredicateWildcards": 8,
+  "maxMerkleProofsContainers": 20,
+  "maxMerkleTreeStateTransitionProofsContainers": 6,
+  "maxDepthMtContainers": 32,
+  "maxDepthMtVds": 6,
+  "maxPublicKeyOf": 2,
+  "maxSignedBy": 4
+}
