@@ -1,0 +1,24 @@
+{
+  "maxInputPods": 2,
+  "maxStatements": 64,
+  "maxPublicStatements": 24,
+  "maxOpenInputStatementOps": 24,
+  "maxCustomPredicates": 20,
+  "maxCustomPredicateVerificationOps": 20,
+  "maxCustomPredicateWildcards": 8,
+  "containers": {
+    "stateOps": {
+      "maxSmall": 32,
+      "maxMedium": 10
+    },
+    "transitionOps": {
+      "maxSmall": 16,
+      "maxMedium": 8
+    },
+    "maxDepthSmall": 8,
+    "maxDepthMedium": 32
+  },
+  "maxDepthMtVds": 6,
+  "maxPublicKeyOps": 3,
+  "maxSignedByOps": 5
+}
